@@ -1,0 +1,13 @@
+const { getDefaultConfig } = require("expo/metro-config");
+const path = require("path");
+
+const config = getDefaultConfig(__dirname);
+
+config.resolver.assetExts.push("pdf");
+
+config.watchFolders = config.watchFolders || [];
+config.resolver.blockList = [
+  /\.local[\\/]/,
+];
+
+module.exports = config;

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilal — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --text: #14221b;
+      --muted: #4b5d53;
+      --border: #e1e8e4;
+      --primary: #1b6b3a;
+      --primary-soft: #e8f3ec;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1410;
+        --card: #15211b;
+        --text: #eef4f0;
+        --muted: #a6b9ae;
+        --border: #24362c;
+        --primary: #3fb96d;
+        --primary-soft: #1a3325;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--primary);
+    }
+    .card p, .card ul {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .card ul {
+      padding-left: 20px;
+    }
+    .card li + li {
+      margin-top: 6px;
+    }
+    a { color: var(--primary); }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="badge" aria-hidden="true">☪</div>
+        <div>
+          <h1 id="page-title">Hilal — Gizlilik Politikası</h1>
+          <p class="subtitle" id="last-updated">Son güncelleme: Kasım 2026 • Hilal Studio</p>
+        </div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main id="content-tr">
+      <section class="card">
+        <h2>Genel Bakış</h2>
+        <p>Hilal ("Uygulama"), Hilal Studio tarafından geliştirilmiş bir İslami yaşam uygulamasıdır. Kullanıcılarımızın gizliliğine saygı duyuyoruz. Bu gizlilik politikası, uygulamamızın hangi verileri işlediğini ve cihazınızda nasıl sakladığını şeffaf biçimde açıklar.</p>
+      </section>
+      <section class="card">
+        <h2>Konum Verisi</h2>
+        <p>Namaz vakitleri ve kıble açısı tamamen cihazınızda hesaplanır. İsteğe bağlı otomatik konum özelliğini açtığınızda cihaz koordinatlarınız yalnızca bulunduğunuz il ve ilçe adını çözmek amacıyla OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) servisine gönderilir. Konum izni tamamen isteğe bağlıdır; izin vermeden Ayarlar ekranından il ve ilçenizi manuel seçebilirsiniz.</p>
+      </section>
+      <section class="card">
+        <h2>Yerel Veri Depolama</h2>
+        <p>Ayarlarınız, dil ve tema tercihleriniz, bildirim ve Ramazan hatırlatıcı ayarlarınız, favorileriniz, zikir sayaçlarınız, kaza takip sayılarınız, hatim ilerlemeniz, günlük ibadet ve oruç kayıtlarınız ile sesli Kur'an tercihleriniz yalnızca cihazınızın yerel deposunda (AsyncStorage) saklanır. Uygulamanın kendi sunucusu yoktur ve bu veriler dışarı aktarılmaz. Uygulamayı cihazınızdan sildiğinizde tüm yerel veriler silinir.</p>
+      </section>
+      <section class="card">
+        <h2>Reklamlar ve Analitik</h2>
+        <p>Hilal'in mevcut sürümünde reklam gösterilmemekte, herhangi bir reklam SDK'sı, analitik aracı veya kullanıcı takip kodu kullanılmamaktadır. İleride reklam veya analitik eklenmesi durumunda bu sayfa ve mağaza bildirimleri önceden güncellenecektir.</p>
+      </section>
+      <section class="card">
+        <h2>Üçüncü Taraf Hizmetler</h2>
+        <ul>
+          <li><strong>Sesli Kur'an:</strong> Seçtiğiniz kâriye ait ayet ses dosyalarını oynattığınızda ses akışı Islamic Network CDN (<code>cdn.islamic.network</code>) üzerinden alınır.</li>
+          <li><strong>Konum İsimlendirme (İsteğe Bağlı):</strong> Otomatik GPS modunda yalnızca şehir/ilçe adını göstermek için OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) kullanılır.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Veri Paylaşımı ve Satışı</h2>
+        <p>Kişisel verilerinizi toplamıyor, üçüncü taraflara satmıyor, kiralamıyor veya ticari amaçla paylaşmıyoruz.</p>
+      </section>
+      <section class="card">
+        <h2>Çocukların Gizliliği</h2>
+        <p>Uygulama, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Uygulamadaki tüm içerik eğitim ve ibadet amaçlıdır.</p>
+      </section>
+      <section class="card">
+        <h2>İletişim</h2>
+        <p>Sorularınız veya talepleriniz için bize ulaşabilirsiniz: <a href="mailto:support@example.com">support@example.com</a></p>
+      </section>
+    </main>
+
+    <main id="content-en" hidden>
+      <section class="card">
+        <h2>Overview</h2>
+        <p>Hilal ("App") is an Islamic lifestyle application developed by Hilal Studio. We respect your privacy and do not operate user accounts or personal data servers. This policy explains what data the app processes and stores.</p>
+      </section>
+      <section class="card">
+        <h2>Location Data</h2>
+        <p>Prayer times and Qibla angles are calculated locally on your device. When you enable optional automatic GPS location, your coordinates are sent solely to OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) to resolve your city and district name. Location permission is completely optional—you can select your city and district manually in Settings without granting permission.</p>
+      </section>
+      <section class="card">
+        <h2>Local Storage</h2>
+        <p>Your preferences, notification and Ramadan reminder settings, bookmarks/favorites, dhikr counts, qada prayer counts, Hatim progress, daily worship and fasting logs, and audio preferences are stored exclusively on your device (AsyncStorage). Uninstalling the app removes all locally stored data.</p>
+      </section>
+      <section class="card">
+        <h2>Advertising &amp; Analytics</h2>
+        <p>The current release of Hilal does not display advertisements and does not include any ad network, analytics, or user tracking SDKs.</p>
+      </section>
+      <section class="card">
+        <h2>Third-Party Services</h2>
+        <ul>
+          <li><strong>Audio Quran:</strong> When playing Quran recitation, audio files are streamed from the Islamic Network CDN (<code>cdn.islamic.network</code>).</li>
+          <li><strong>Reverse Geocoding (Optional):</strong> Automatic GPS mode queries OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) only to display your city/district name.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Data Sharing &amp; Sale</h2>
+        <p>We do not collect, sell, rent, or commercially share your personal data with third parties.</p>
+      </section>
+      <section class="card">
+        <h2>Children's Privacy</h2>
+        <p>Hilal does not knowingly collect personal data from children under 13. All content is intended for worship and educational use.</p>
+      </section>
+      <section class="card">
+        <h2>Contact</h2>
+        <p>If you have any questions about this privacy policy, please contact us: <a href="mailto:support@example.com">support@example.com</a></p>
+      </section>
+    </main>
+
+    <footer>© 2026 Hilal Studio — Hilal</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isTr = lang === 'tr';
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.getElementById('content-tr').hidden = !isTr;
+      document.getElementById('content-en').hidden = isTr;
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('page-title').textContent = isTr
+        ? 'Hilal — Gizlilik Politikası'
+        : 'Hilal — Privacy Policy';
+      document.getElementById('last-updated').textContent = isTr
+        ? 'Son güncelleme: Kasım 2026 • Hilal Studio'
+        : 'Last updated: November 2026 • Hilal Studio';
+    }
+  </script>
+</body>
+</html>
